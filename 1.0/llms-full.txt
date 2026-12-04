@@ -297,7 +297,7 @@ Each provider needs an app registration pointing at `<baseURL>/callback/<provide
 #### Entra ID
 
 1. Azure Portal → **Microsoft Entra ID → App registrations → New registration**. Add a **Web** redirect URI: `https://dwpk.example.com/callback/entra-id`.
-2. Under **Certificates &amp; secrets**, create a client secret.
+2. Under **Certificates & secrets**, create a client secret.
 3. The issuer URL is `https://login.microsoftonline.com/<tenant-id>/v2.0`.
 
 ```
@@ -314,7 +314,7 @@ See [Mapping OAuth2 groups](<#mapping-oauth2-groups-to-adminuser-roles>) below f
 
 #### Google
 
-1. [Google Cloud Console](<https://console.cloud.google.com/>) → **APIs &amp; Services → Credentials → Create Credentials → OAuth client ID**, application type **Web application**.
+1. [Google Cloud Console](<https://console.cloud.google.com/>) → **APIs & Services → Credentials → Create Credentials → OAuth client ID**, application type **Web application**.
 2. Add an authorized redirect URI: `https://dwpk.example.com/callback/google`.
 3. The issuer URL is `https://accounts.google.com`.
 

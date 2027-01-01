@@ -34,6 +34,14 @@ updates:
       gomod:
         patterns:
           - "*"
+    # k8s.io minors must match the ones controller-runtime is built for
+    ignore:
+      - dependency-name: k8s.io/api
+        update-types: [version-update:semver-minor, version-update:semver-major]
+      - dependency-name: k8s.io/apimachinery
+        update-types: [version-update:semver-minor, version-update:semver-major]
+      - dependency-name: k8s.io/client-go
+        update-types: [version-update:semver-minor, version-update:semver-major]
     commit-message:
       prefix: fix
       include: scope
